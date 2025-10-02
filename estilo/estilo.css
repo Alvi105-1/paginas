@@ -1,0 +1,31 @@
+.padre{
+    background-color: aquamarine;
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: 7fr 2fr ;
+    grid-template-rows: 1fr 5fr 1fr;
+}
+.me{
+    background-color: azure;
+    grid-column: 1/3;
+    grid-row: 1/2;
+}
+.con{
+    background-color: azure;
+    grid-column: 1/2;
+    grid-row: 2/3;
+}
+.ads{
+    background-color: azure;
+    grid-column: 2/3;
+    grid-row: 2/3;
+}
+.pi{
+    background-color: azure;
+    grid-column: 1/3;
+    grid-row: 3/4;
+}
+.img{
+    width: 50px;
+    height: 100px;
+}
